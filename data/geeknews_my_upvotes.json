@@ -1,5 +1,131 @@
 [
   {
+    "url": "https://news.hada.io/topic?id=37196",
+    "title": "Woz는 컴퓨터를 만들기도 전에 어떻게 Apple 1 BASIC을 작성했을까?",
+    "description": "Steve Wozniak은 단순한 설계안이 아니라 실제 6502 기계어를 종이에 작성하고, 명령어를 직접 16진수로 변환하는 수작업 어셈블로 BASIC을 구현함...",
+    "date": "2026-11-15"
+  },
+  {
+    "url": "https://news.hada.io/topic?id=37181",
+    "title": "Text.js - 브라우저 콘솔에서 동작하는 앱을 만드는 React 프레임워크",
+    "description": "React 컴포넌트와 훅으로 텍스트 UI와 키 입력을 정의하면, Text.js가 브라우저 개발자 도구의 Console 탭에 앱을 렌더링 Box와 Text로 레이아웃을...",
+    "date": "2026-11-15"
+  },
+  {
+    "url": "https://news.hada.io/topic?id=37166",
+    "title": "테크 기업들이 프라이버시의 개념을 다시 바꾸려 함",
+    "description": "스마트 안경과 녹음형 웨어러블은 사용자 한 사람의 선택으로 주변인의 대화와 행동까지 기록하며, 프라이버시 문제를 물리적 일상으로 더 깊이 확...",
+    "date": "2026-11-15"
+  },
+  {
+    "url": "https://news.hada.io/topic?id=37150",
+    "title": "AI가 코딩을 해결했다면, 왜 내 소프트웨어는 여전히 그대로일까? [영상]",
+    "description": "Jonathan Blow는 AI의 코드 생성 속도와 저렴한 비용은 인정하지만, 복잡한 소프트웨어의 품질과 사용자 경험이 크게 개선됐다는 증거는 보지 못했...",
+    "date": "2026-11-14"
+  },
+  {
+    "url": "https://news.hada.io/topic?id=37128",
+    "title": "No AI Slop 선언문",
+    "description": "AIE Code Summit 2026의 발표자와 참가자들이 함께 작성한 선언문 2001년 17명의 엔지니어가 문서 중심의 무거운 개발 프로세스에 맞서 애자일 선...",
+    "date": "2026-11-14"
+  },
+  {
+    "url": "https://news.hada.io/topic?id=37068",
+    "title": "Gemini 4 Hydrogen - 일상적인 코딩과 에이전트 작업을 위한 빠른 실행 모델",
+    "description": "Google이 Gemini 4 Hydrogen을 공개함. 깊고 장기적인 추론에 집중하는 Carbon과 Argon을 보완하면서, 일상적인 코딩과 다양한 에이전트 작업을 단...",
+    "date": "2026-11-13"
+  },
+  {
+    "url": "https://news.hada.io/topic?id=37017",
+    "title": "OpenMAIC - 주제나 문서를 AI 교사와 토론하는 수업으로 만드는 오픈소스 플랫폼",
+    "description": "배우고 싶은 주제를 적거나 자료를 올리면 슬라이드, 퀴즈, 조작해 볼 수 있는 시뮬레이션, 프로젝트 기반 학습(PBL) 을 포함한 수업을 자동 생성 ...",
+    "date": "2026-11-12"
+  },
+  {
+    "url": "https://news.hada.io/topic?id=37011",
+    "title": "Gemini Decisions API - 입력 하나에 최대 1,000개 질문을 평가하는 멀티모달 API",
+    "description": "Google이 Gemini Decision 1 기반의 판단 API를 공개함. 텍스트, 이미지, 오디오, 영상, PDF를 하나의 입력으로 묶고, 그 입력에 대해 예/아니요, ...",
+    "date": "2026-11-12"
+  },
+  {
+    "url": "https://news.hada.io/topic?id=37001",
+    "title": "AWS가 마침내 자체 AWS 에뮬레이터를 만들었다",
+    "description": "AWS Emulator는 실제 AWS를 호출하지 않고 로컬 머신, 개발 서버, CI에서 AWS API를 사용하는 소프트웨어를 테스트하는 도구로, AWS 계정 없이 사...",
+    "date": "2026-11-12"
+  },
+  {
+    "url": "https://news.hada.io/topic?id=36991",
+    "title": "Expo의 Exact - React 없이 웹·iOS·macOS·Linux 앱을 만드는 AI 에이전트 중심 런타임",
+    "description": "Expo가 공개한 Rust 기반 크로스 플랫폼 애플리케이션 런타임으로, 하나의 코드베이스에서 웹과 macOS, iOS, Linux의 네이티브 앱을 개발할 수 있...",
+    "date": "2026-11-11"
+  },
+  {
+    "url": "https://news.hada.io/topic?id=36981",
+    "title": "투박한 차단 망치로 단순한 봇을 가차 없이 막기",
+    "description": "B6는 robots.txt에서 접근을 금지한 숨은 허니팟에 방문하면 해당 IP를 .htaccess에 등록해 사이트 전체 접근을 차단하는 도구임 OpenBenches.org ...",
+    "date": "2026-11-11"
+  },
+  {
+    "url": "https://news.hada.io/topic?id=36980",
+    "title": "Microsoft, macOS용 Process Explorer 공개",
+    "description": "Sysinternals Process Explorer for Mac은 Microsoft의 프로세스 검사 도구를 macOS용으로 구현한 네이티브 앱임 실시간 트리에서 어떤 프로세스가...",
+    "date": "2026-11-11"
+  },
+  {
+    "url": "https://news.hada.io/topic?id=36969",
+    "title": "책이 제 역할을 하지 못하는 이유 (2019)",
+    "description": "읽을 땐 이해한 것 같은데, 막상 누가 “그게 왜 그래?”라고 물으면 설명이 막힐 때가 있음. 저자는 이 경험에서 출발해 복잡한 지식을 가르치는 데...",
+    "date": "2026-11-11"
+  },
+  {
+    "url": "https://news.hada.io/topic?id=36955",
+    "title": "AI 사용은 취약한 코드베이스를 만든다",
+    "description": "AI는 당장 주어진 코딩 문제를 잘 풀어도, 그 변경이 코드베이스 전체의 유지보수에 어떤 영향을 줄지 놓치기 쉬움 AI가 만든 테스트는 이미 다루...",
+    "date": "2026-11-11"
+  },
+  {
+    "url": "https://news.hada.io/topic?id=36935",
+    "title": "Amazon, Sonnet 4.6을 Strands Decider로 대체해 수백만 달러 절감",
+    "description": "아마존이 대규모 내부 티켓 분류에 쓰던 클로드 Sonnet 4.6을 Strands Decider E4B로 교체. 티켓 100만 건당 약 22,200달러에서 500달러로 98% 줄...",
+    "date": "2026-11-10"
+  },
+  {
+    "url": "https://news.hada.io/topic?id=36917",
+    "title": "raea - AI가 코드로 만든 영상/3D/게임을 GPU에서 렌더링하는 엔진",
+    "description": "만들고 싶은 것을 말하면 AI 에이전트가 React/TypeScript 코드로 작성하고 GPU로 렌더링 영상 및 모션 그래픽은 텍스트, SVG, 애니메이션을 합성...",
+    "date": "2026-11-10"
+  },
+  {
+    "url": "https://news.hada.io/topic?id=36894",
+    "title": "Flide - Jev같은 의사결정 모델을 최대 9.5배 빠르게 실행",
+    "description": "Flide는 Jev 계열 의사결정 모델용 추론 인프라임. 정확한 상태 분기(exact state forking)를 통해 vLLM과 SGLang 대비 최대 9.5배 빠른 추론이 가...",
+    "date": "2026-11-10"
+  },
+  {
+    "url": "https://news.hada.io/topic?id=36870",
+    "title": "웹이면 충분하고도 남는다",
+    "description": "브라우저에는 암호화, 3D 그래픽, 오디오 같은 기능이 이미 들어 있음. 이 기능을 활용하는 데 드는 수고가 줄면서, 큰 팀이 만들던 웹 앱을 개인...",
+    "date": "2026-11-09"
+  },
+  {
+    "url": "https://news.hada.io/topic?id=36856",
+    "title": "AI에 회사 맥락을 제공하고 ‘회사 두뇌’를 구축하는 방법",
+    "description": "AI가 회사에 맞는 답을 하려면 지표 정의, 정책, 업무 방식처럼 추측할 수 없는 정보를 문서화하고, 실제 업무 도구와 연결해 팀 전체가 공유해야 ...",
+    "date": "2026-11-09"
+  },
+  {
+    "url": "https://news.hada.io/topic?id=36842",
+    "title": "나는 AI로 인한 두뇌 과부하에 이렇게 대처한다",
+    "description": "Claude Code나 Codex의 응답을 기다리며 작업을 늘리다 보면 여러 대화의 맥락을 동시에 붙잡게 됨. 이를 줄이기 위해 작업 순서와 맥락 관리를 우...",
+    "date": "2026-11-09"
+  },
+  {
+    "url": "https://news.hada.io/topic?id=36827",
+    "title": "골드만 삭스, 은행원과 트레이더의 Claude Code 사용 제한",
+    "description": "Goldman Sachs가 생산성과 위험 검토를 거쳐 Claude Code와 GitHub 사용을 엔지니어 중심으로 제한하여, 대부분의 은행원과 트레이더가 업무에서 ...",
+    "date": "2026-11-09"
+  },
+  {
     "url": "https://news.hada.io/topic?id=36756",
     "title": "Unleash - 재배포 없이 새 기능을 켜고 끄는 오픈소스 기능 플래그 서버",
     "description": "새 기능을 최종 사용자에게 언제, 어떻게 공개할지 제어하는 오픈소스 기능 관리 솔루션으로, 프로덕션 코드를 작고 관리하기 쉬운 단위로 배포할 ...",
