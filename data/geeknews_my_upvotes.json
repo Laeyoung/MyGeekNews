@@ -1,5 +1,89 @@
 [
   {
+    "url": "https://news.hada.io/topic?id=38091",
+    "title": "Hyper Elements - React 컴포넌트로 이메일, 웹페이지, PDF, 이미지를 만드는 라이브러리",
+    "description": "\"에이전트를 위한 콘텐츠 엔진\" : 더 빠르고, 토큰을 적게 쓰고, 하나의 디자인으로 재사용하며, 어떤 에이전트든 사용 가능 영수증/인보이스/랜딩...",
+    "date": "2026-11-30"
+  },
+  {
+    "url": "https://news.hada.io/topic?id=38070",
+    "title": "가족끼리 공유하는 2단계 인증 코드가 필요한 이유",
+    "description": "“엄마, 휴대폰이 고장 나서 번호가 바뀌었어” 같은 가족 사칭에 대비해, 30초마다 바뀌는 가족 전용 암호(TOTP) 를 만들어 서로를 확인하는 방법 ...",
+    "date": "2026-11-29"
+  },
+  {
+    "url": "https://news.hada.io/topic?id=38052",
+    "title": "Show GN: UI Pattern Atlas - UI 패턴 사전",
+    "description": "\"스크롤 내릴 땐 숨고 올릴 때만 나오는 헤더로 바꿔 줘.\" 요즘은 AI로 백엔드부터 프론트까지 다 만듭니다. UI를 다듬을 때 이렇게 길게 설명하거...",
+    "date": "2026-11-29"
+  },
+  {
+    "url": "https://news.hada.io/topic?id=38035",
+    "title": "모든 코드가 엉망이다, 내 코드만 빼고 [영상]",
+    "description": "Grok Bot 팀의 Lauren Tan은 한 달에 PR 약 3,000건을 프로덕션에 반영함. 자는 동안에도 에이전트가 PR을 병합할 수 있는 환경을 갖추는 데 6개월...",
+    "date": "2026-11-29"
+  },
+  {
+    "url": "https://news.hada.io/topic?id=37996",
+    "title": "Tabernetes: 브라우저 탭을 노드로 사용하는 Kubernetes 클러스터",
+    "description": "Tabernetes는 브라우저 탭을 Kubernetes 노드로 등록하고, 탭 안에서 부팅한 Linux 커널로 스케줄러가 배정한 파드의 프로그램을 실행함 클러스터 ...",
+    "date": "2026-11-28"
+  },
+  {
+    "url": "https://news.hada.io/topic?id=37993",
+    "title": "Unkernel: 실제 Linux 커널을 WebAssembly로 컴파일",
+    "description": "실제 Linux 커널을 WebAssembly로 컴파일해 브라우저 탭에서 실행함. Debian과 Alpine의 ARM64 패키지도 apt나 apk로 설치해 그대로 쓸 수 있음 De...",
+    "date": "2026-11-28"
+  },
+  {
+    "url": "https://news.hada.io/topic?id=37885",
+    "title": "OpenAI, GPT-6.2 과금 오류 수정으로 실사용량 축소",
+    "description": "GPT-6.2 출시 당시 대부분 사용자의 Astra와 Sol 사용량에 잘못된 할인이 적용된 오류를 수정함. 이제 같은 작업을 수행해도 요금제의 사용 한도를...",
+    "date": "2026-11-26"
+  },
+  {
+    "url": "https://news.hada.io/topic?id=37866",
+    "title": "2026 앱 수익화 현황: 앱이 월 500달러에서 100만 달러까지 성장하는 방법",
+    "description": "Superwall에서 수익이 발생한 앱 9,770개의 12개월 데이터를 분석한 결과, 약 4개 중 1개가 다음 매출 구간으로 성장함. 상위 앱은 결제 유도 화면...",
+    "date": "2026-11-26"
+  },
+  {
+    "url": "https://news.hada.io/topic?id=37850",
+    "title": "세상에, 세상에, 세상에, 세상에: 지금 벌어지는 일의 엄청난 규모",
+    "description": "이론 컴퓨터과학자 Scott Aaronson이 AI를 통한 수학 난제 해결이 잇따르는 상황을 돌아봄. 개별 문제의 해답을 얻는 수준을 넘어, 수학적 진실의 ...",
+    "date": "2026-11-26"
+  },
+  {
+    "url": "https://news.hada.io/topic?id=37806",
+    "title": "2026년 기업용 AI 현황",
+    "description": "기업용 AI 활용 지출이 2026년 9월 기준 연환산 1,770억 달러로 전년 대비 5.4배 증가함. 에이전트의 자율 병렬 실행으로 지출이 사용자 수보다 수...",
+    "date": "2026-11-25"
+  },
+  {
+    "url": "https://news.hada.io/topic?id=37797",
+    "title": "Microsoft, 대규모 장애 이후 ‘Code Red’ 선언…내부 메모로 드러난 대응 문제",
+    "description": "Microsoft가 24시간 서비스 장애 이후 재발 방지와 복구 체계 개선을 최우선으로 추진하는 ‘Code Red’에 돌입함. 내부 메모에는 엔지니어링 체계와...",
+    "date": "2026-11-25"
+  },
+  {
+    "url": "https://news.hada.io/topic?id=37739",
+    "title": "경영진과 대화하는 법: 논쟁하기 전에 금액으로 환산하라",
+    "description": "경영진에게 기술적 판단을 설득하려면 얻을 가치나 피할 위험을 금액으로 환산해야 함. 기술적으로 더 옳은 논거만으로는 의사결정을 이끌기 어려...",
+    "date": "2026-11-24"
+  },
+  {
+    "url": "https://news.hada.io/topic?id=37687",
+    "title": "에이전트 시대의 Postgres 데이터베이스",
+    "description": "사람이 소수의 데이터베이스를 오래 운영하던 방식에서, AI 에이전트가 작업에 필요한 데이터베이스를 대량으로 만들고 폐기하는 방식으로 활용이 ...",
+    "date": "2026-11-23"
+  },
+  {
+    "url": "https://news.hada.io/topic?id=37639",
+    "title": "AI는 모두에게 같은 조언을 하고 있다",
+    "description": "30개 기업의 AI 65개에 127,918회 질문한 실험에서, 취향이나 상황에 대한 설명 없이 받은 일상 조언이 특정 답으로 쏠림. 책 추천의 73%는 『죽음...",
+    "date": "2026-11-22"
+  },
+  {
     "url": "https://news.hada.io/topic?id=37496",
     "title": "Kiri - 무료 ngrok 대안을 내장한 경량 Docker Desktop 대체재",
     "description": "기존 Docker 이미지와 명령을 그대로 사용하는 컨테이너 런타임으로, 맥/윈도우/리눅스에서 실행 docker CLI, Compose, buildx와 Docker Engine AP...",
