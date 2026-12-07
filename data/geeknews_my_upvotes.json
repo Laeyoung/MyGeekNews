@@ -1,5 +1,71 @@
 [
   {
+    "url": "https://news.hada.io/topic?id=38437",
+    "title": "1timeio - 비밀번호와 파일을 일회용 링크로 공유하는 오픈소스 도구",
+    "description": "비밀번호, API 키, 파일을 암호화한 일회용 링크로 공유. 보내는 사람과 받는 사람 모두 가입 없이 이용 가능 기본적으로 한 번 열람하거나 다운로...",
+    "date": "2026-12-06"
+  },
+  {
+    "url": "https://news.hada.io/topic?id=38430",
+    "title": "최근 암호학 발전에 관한 Anthropic과 OpenAI의 공동 성명",
+    "description": "Anthropic과 OpenAI 연구진은 최근 몇 달간 미공개 모델을 시험하던 중, 인터넷을 보호하는 일부 암호 기술에서 기초 수학에 내재한 취약점을 각각...",
+    "date": "2026-12-06"
+  },
+  {
+    "url": "https://news.hada.io/topic?id=38419",
+    "title": "AI 제품이 X에서 입소문을 타는 데 드는 비용, 10만 달러",
+    "description": "X에서 입소문을 탄 Jev, Griffin, Tacit, Truffle의 출시에는 유료 마케팅 대행사 Doomers AI가 참여했음. 잠재 고객이 이미 팔로우하는 크리에이...",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://news.hada.io/topic?id=38418",
+    "title": "Deno의 몰락",
+    "description": "Deno의 초기 기여자이자 세 번째 직원인 Kitson Kelly가 팀의 Cloudflare 합류를 계기로, 웹 표준과 내장 개발 도구를 앞세운 Deno가 왜 독립 런타...",
+    "date": "2026-12-05"
+  },
+  {
+    "url": "https://news.hada.io/topic?id=38335",
+    "title": "Declare - 사람과 AI 에이전트를 위한 선언형 UI 언어",
+    "description": "화면 구조, 상태, 레이아웃, 애니메이션을 한 파일에 선언하는 UI 전용 언어. 버튼을 눌렀을 때의 처리나 데이터 계산은 TypeScript로 작성 화면 ...",
+    "date": "2026-12-04"
+  },
+  {
+    "url": "https://news.hada.io/topic?id=38323",
+    "title": "오픈 웨이트 모델은 얼마나 뒤처져 있을까?",
+    "description": "주요 오픈 웨이트 모델 여러 개는 가중치 공개 시점에 독점 모델이 약 2~6개월 전 도달한 성능을 기록함 비교에는 Artificial Analysis Progress I...",
+    "date": "2026-12-04"
+  },
+  {
+    "url": "https://news.hada.io/topic?id=38311",
+    "title": "Cloudflare, 양자내성암호 전면 전환 목표를 2027년으로 앞당겨",
+    "description": "Cloudflare가 모든 제품과 내부 인프라의 양자내성 암호 전환 목표를 2029년에서 2027년으로 앞당김 AI로 가속화된 연구와 자체 위험 분석, 미국 ...",
+    "date": "2026-12-03"
+  },
+  {
+    "url": "https://news.hada.io/topic?id=38265",
+    "title": "Anthropic과 OpenAI는 비밀리에 사용하는 내부 모델을 공개해야 한다",
+    "description": "드워케시 파텔은 새 AI 모델을 일반 사용자에게 최소 90일간 제공한 뒤에야 그 모델을 더 강력한 후속 모델 개발에 쓸 수 있도록 법으로 정하자고 ...",
+    "date": "2026-12-03"
+  },
+  {
+    "url": "https://news.hada.io/topic?id=38258",
+    "title": "쓰라린 교훈이 당신의 AI 팩토리를 집어삼켰다",
+    "description": "더 크고 똑똑한 모델이 등장하면 모델 위에 덧붙인 워크플로와 하네스가 효용을 잃지만, 많은 사용자는 수개월 동안 낡은 방식을 고수함 복잡한 지...",
+    "date": "2026-12-02"
+  },
+  {
+    "url": "https://news.hada.io/topic?id=38183",
+    "title": "논문 작성은 더 이상 능력의 신호가 아니다",
+    "description": "AI 에이전트로 그럴듯한 논문을 작성하기 쉬워지면서, 논문 작성 자체는 더 이상 높은 능력을 보여주는 신호가 되지 못함 Daniel Lemire는 어려운 ...",
+    "date": "2026-12-01"
+  },
+  {
+    "url": "https://news.hada.io/topic?id=38169",
+    "title": "2027년 AI 엔지니어가 되는 가장 빠른 방법 - 전 Codex 개발자의 조언 [영상]",
+    "description": "응용 AI 엔지니어 채용에서는 실제 사용자 문제를 풀고, 서비스 규모에 맞게 시스템을 설계하는 능력을 중요하게 봄. 기존 소프트웨어 개발 경험도...",
+    "date": "2026-12-01"
+  },
+  {
     "url": "https://news.hada.io/topic?id=38091",
     "title": "Hyper Elements - React 컴포넌트로 이메일, 웹페이지, PDF, 이미지를 만드는 라이브러리",
     "description": "\"에이전트를 위한 콘텐츠 엔진\" : 더 빠르고, 토큰을 적게 쓰고, 하나의 디자인으로 재사용하며, 어떤 에이전트든 사용 가능 영수증/인보이스/랜딩...",
@@ -24,6 +90,12 @@
     "date": "2026-11-29"
   },
   {
+    "url": "https://news.hada.io/topic?id=38029",
+    "title": "슬롯바운드 - AI로 만들고 약 20억 매출을 낸 1인 개발 게임",
+    "description": "게임 개발 경험이 없던 Optima Arch 김민 대표가 AI로 첫 게임 《슬롯바운드》를 만들어, 개발 시작 392일 만에 스팀에 직접 출시함 3×3 슬롯을 돌...",
+    "date": "2026-11-29"
+  },
+  {
     "url": "https://news.hada.io/topic?id=37996",
     "title": "Tabernetes: 브라우저 탭을 노드로 사용하는 Kubernetes 클러스터",
     "description": "Tabernetes는 브라우저 탭을 Kubernetes 노드로 등록하고, 탭 안에서 부팅한 Linux 커널로 스케줄러가 배정한 파드의 프로그램을 실행함 클러스터 ...",
@@ -34,6 +106,12 @@
     "title": "Unkernel: 실제 Linux 커널을 WebAssembly로 컴파일",
     "description": "실제 Linux 커널을 WebAssembly로 컴파일해 브라우저 탭에서 실행함. Debian과 Alpine의 ARM64 패키지도 apt나 apk로 설치해 그대로 쓸 수 있음 De...",
     "date": "2026-11-28"
+  },
+  {
+    "url": "https://news.hada.io/topic?id=37889",
+    "title": "1980년대부터 현재까지, UI 디자인 가이드 69종 모음",
+    "description": "1980년대 초부터 현재까지 UI 스타일 가이드 69종을 모은 아카이브. 데스크톱과 모바일 등 여러 플랫폼의 설계 지침을 통해, 시대와 회사별 인터페...",
+    "date": "2026-11-26"
   },
   {
     "url": "https://news.hada.io/topic?id=37885",
